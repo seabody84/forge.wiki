@@ -151,7 +151,7 @@ Finally since we createda new effect on our card, we need to update the image. C
 
 I used the same online card creator to make the change to our card:
 
-[[/images/Goblin%20Card%20Guide_update.fullborder.jpg]]
+<img src="images/Goblin%20Card%20Guide_update.fullborder.jpg" width="250"/>
 
 Simply save and rename the image to "Goblin Card Guide.fullborder.jpg" then overwrite the previous file we used in:
 
